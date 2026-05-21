@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "aw-watcher-virtualdesktop"
+version = "0.1.0"
+description = "ActivityWatch watcher for Windows virtual desktops"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MPL-2.0" }
+dependencies = [
+    "aw-client",
+    "aw-core",
+]
+
+[project.scripts]
+aw-watcher-virtualdesktop = "aw_watcher_virtualdesktop.main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aw_watcher_virtualdesktop"]

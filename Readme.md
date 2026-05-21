@@ -67,7 +67,3 @@ HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\VirtualDesktops
 ```
 
 It sends a heartbeat to ActivityWatch every 5 seconds containing the desktop ID and its human-readable name (if one has been set in Windows settings).
-
-## License
-
-MIT
